@@ -204,8 +204,9 @@ function PracticeSession({ questions, attempts, setAttempts, bookmarks, onBookma
           <span>{checked} checked</span>
           <progress value={checked} max={questions.length} aria-label="Questions checked" />
         </div>
-        <button type="button" className="secondary-btn practice-toggle" aria-expanded={open} aria-controls="practice-palette" onClick={() => setOpen(!open)}>
-          {open ? "Hide Question Palette" : "Question Palette"}
+        <button type="button" className="palette-toggle-btn" aria-expanded={open} aria-controls="practice-palette" onClick={() => setOpen(!open)} title="Show or hide question navigation">
+          ▦ <span className="palette-btn-label">Question palette</span>
+          <span className="palette-btn-state">{open ? "Hide" : "Show"}</span>
         </button>
       </div>
       <div className={open ? "practice-workspace palette-visible" : "practice-workspace"}>
