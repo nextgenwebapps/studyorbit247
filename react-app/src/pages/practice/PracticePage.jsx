@@ -201,8 +201,7 @@ function PracticeSession({ questions, attempts, setAttempts, bookmarks, onBookma
       <div className="practice-session-bar">
         <div>
           <strong>Question {current + 1} of {questions.length}</strong>
-          <span>{checked} checked</span>
-          <progress value={checked} max={questions.length} aria-label="Questions checked" />
+          <progress style={{ width: "65%", justifySelf: "start" }} value={checked} max={questions.length} aria-label="Questions checked" />
         </div>
         <button type="button" className="palette-toggle-btn" aria-expanded={open} aria-controls="practice-palette" onClick={() => setOpen(!open)} title="Show or hide question navigation">
           ▦ <span className="palette-btn-label">Question palette</span>
