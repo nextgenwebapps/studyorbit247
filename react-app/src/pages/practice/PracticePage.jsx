@@ -199,9 +199,9 @@ function PracticeSession({ questions, attempts, setAttempts, bookmarks, onBookma
   return (
     <>
       <div className="practice-session-bar">
-        <div>
+        <div style={{ gridTemplateColumns: "max-content" }}>
           <strong>Question {current + 1} of {questions.length}</strong>
-          <progress style={{ width: "65%", justifySelf: "start" }} value={checked} max={questions.length} aria-label="Questions checked" />
+          <progress style={{ width: "100%", minWidth: 0, justifySelf: "start" }} value={checked} max={questions.length} aria-label="Questions checked" />
         </div>
         <button type="button" className="palette-toggle-btn" aria-expanded={open} aria-controls="practice-palette" onClick={() => setOpen(!open)} title="Show or hide question navigation">
           ▦ <span className="palette-btn-label">Question palette</span>
